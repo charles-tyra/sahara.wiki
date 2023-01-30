@@ -1,4 +1,6 @@
-Appreciate you taking your time to check out Sahara, an Amazon clone. Below you will find links to specific information about this fullstack project.
+Appreciate you taking your time to check out Sahara, an Amazon clone.
+
+Below you will find links to specific information about this fullstack project.
 
 ## Sahara Design Documents
 ### [Live Site](https://github.com/charles-tyra/sahara)
