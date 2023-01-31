@@ -55,7 +55,8 @@
 | `id`        | bigint   | not null, primary key |
 | `item_id`   | bigint   | not null, indexed, foreign key |
 | `author_id` | bigint   | not null, indexed, foreign key |
-| `body`      | string   | not null |
+| `title`     | string   | not null |
+| `body`      | text     | not null |
 | `rating`    | int      | not null |
 
 * `item_id` references `items`
