@@ -17,7 +17,8 @@
          }
       },
       cart: {
-
+         want to get down items and carts to a more understandable schema before
+         creating a sample state - not 100% happy with my schema.
       },
       items: {
 
