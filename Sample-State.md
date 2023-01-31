@@ -36,7 +36,7 @@
             item_id: 3,
             author_id: 6,
             title: 'love love love!',
-            body: 'my dog loved this! Don't listen to the other reviews, their dogs are snobs!',
+            body: "my dog loved this! Don't listen to the other reviews, their dogs are snobs!",
             rating: 3
          }
       }
