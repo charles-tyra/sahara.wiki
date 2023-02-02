@@ -2,26 +2,54 @@
 
 {
    entities: {
-      user: {
+      users: {
          1: {
             id: 1,
-            email: 'chihuahuadiver@comcast.net'
+            email: 'chihuahuadiver@comcast.net',
+            first_name: 'Chad',
+            last_name: 'Deichert'
          },
          6: {
             id: 6,
-            email: 'birdking9@comcast.net'
+            email: 'birdking9@comcast.net',
+            first_name: 'Evan',
+            last_name: 'Tyrakowski'
          },
          7: {
             id: 7,
-            email: 'charles132465798@neopets.com'
+            email: 'charles132465798@neopets.com',
+            first_name: 'Chevan',
+            last_name: 'Van Nuys'
          }
       },
-      cart: {
-         want to get down items and carts to a more understandable schema before
-         creating a sample state - not 100% happy with my schema.
+      carts: {
+         1: {
+            id: 1,
+            item_id: 1,
+            owner_id: 6,
+            quantity: 2
+         },
+         2: {
+            id: 2,
+            item_id: 5,
+            owner_id: 6,
+            quantity: 1
+         },
+         4: {
+            id: 4,
+            item_id: 2,
+            owner_id: 7,
+            quantity: 16
+         }
       },
       items: {
-
+         1: {
+            id: 1,
+            item_name: 'Doormat',
+            image_url: 'products/neopets-holiday-wrap-around-unisex-crew-neck-sweatshirt',
+            price: '65.95',
+            description: 'Truly a priceless piece, must have.'
+         }
       },
       reviews: {
          1: {
