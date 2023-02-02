@@ -49,8 +49,6 @@
 | `created_at`| datetime | not null |
 | `updated_at`| datetime | not null |
 
-* `cart_id` references `cart`
-* `cart_id` index: true
 * `quantity` index: true
 * `has_many carts`
 * `has_many reviews`
