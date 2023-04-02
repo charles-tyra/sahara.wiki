@@ -15,7 +15,8 @@
 
 * `email` unique: true, index: true
 * `session_token` unique: true, index: true
-* `has_one cart`
+* `has_many cart`
+* `has_many cart_items`
 * `has_many reviews`
 
 
